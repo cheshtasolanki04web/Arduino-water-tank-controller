@@ -25,9 +25,9 @@ This hysteresis logic (20% ON, 95% OFF) prevents the pump from turning on and of
 The original plan was to drive a water pump through the relay. Since the pump was defective, the relay's ON/OFF action is shown through its indicator LED instead. For the demo, an object (earbuds case) is moved in front of the ultrasonic sensor to simulate rising and falling water levels.
 
 ## Project Photos
-![Working Setup](working1.jpg)
-![Wiring View](working2.jpg)
-![Close-up](working3.jpg)
+![Working Setup](working1.jpeg)
+![Wiring View](working2.jpeg)
+![Close-up](working3.jpeg)
 
 ## Getting Started
 1. Open the `.ino` file in Arduino IDE
